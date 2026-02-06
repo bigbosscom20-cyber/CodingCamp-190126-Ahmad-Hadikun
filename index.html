@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List App</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📋 Todo List</h1>
+        
+        <!-- Form Input -->
+        <div class="input-section">
+            <h2>➕ Add a new task</h2>
+            <form id="todoForm">
+                <input type="text" id="taskInput" placeholder="Enter task here..." required>
+                <input type="date" id="dateInput" required>
+                <button type="submit" class="btn">➕ Add Task</button>
+            </form>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+            <select id="filterSelect">
+                <option value="all">All Tasks</option>
+                <option value="pending">Pending</option>
+                <option value="completed">Completed</option>
+            </select>
+            <button id="deleteAllBtn" class="btn delete-btn">🗑️ DELETE ALL</button>
+        </div>
+
+        <!-- Todo List -->
+        <div class="list-section">
+            <table>
+                <thead>
+                    <tr>
+                        <th>TASK</th>
+                        <th>DUE DATE</th>
+                        <th>STATUS</th>
+                        <th>ACTION</th>
+                    </tr>
+                </thead>
+                <tbody id="todoList">
+                    <!-- Tasks will be added here by JavaScript -->
+                </tbody>
+            </table>
+            
+            <div id="noTasks" class="no-tasks">
+                <p>📭 No tasks found</p>
+                <p>Start by adding a task above</p>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>Total: <span id="totalCount">0</span> | 
+               Pending: <span id="pendingCount">0</span> | 
+               Completed: <span id="completedCount">0</span></p>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
